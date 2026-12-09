@@ -196,6 +196,9 @@ THEMES = {
         ]
     }
 }
+if "original_story" in st.session_state and st.session_state.original_story:
+    if isinstance(st.session_state.original_story.get("KI"), str):
+        st.session_state.clear()
 
 defaults = {
     "players": ["Anna", "Bence", "Csilla", "Dávid", "Eszter"],
