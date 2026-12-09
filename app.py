@@ -228,9 +228,13 @@ elif st.session_state.phase == "results":
             {"slot": "HOL", "type": "HELYTORZÍTÁS", "req": "nyilvános", "hint": "Nyilvános szabadtéri hely", "text": "a titkos katonai kísérleti telepen"},
             {"slot": "HOL", "type": "KONTEÓ", "req": "zárt", "hint": "Zárt helyiség", "text": "a föld alatti aranybánya mélyén"},
             {"slot": "HOGYAN", "type": "BALJÓS MÓD", "req": "álca", "hint": "Eltakart / álcázott megjelenés", "text": "mint egy nemzetközi mesterkém"},
-        {"slot": "HOGYAN", "type": "KONTEÓ", "req": "titkos", "hint": "Titkolózó viselkedés", "text": "titkos kódokat suttogva a mikrofonba"}
+            {"slot": "HOGYAN", "type": "KONTEÓ", "req": "titkos", "hint": "Titkolózó viselkedés", "text": "titkos kódokat suttogva a mikrofonba"}
+        ]
     }
 }
+
+defaults = {
+
 elif st.session_state.phase == "gossip_turn":
     gossipers = st.session_state.gossipers
     if st.session_state.turn_index < len(gossipers):
