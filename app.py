@@ -231,8 +231,6 @@ elif st.session_state.phase == "results":
             {"slot": "HOGYAN", "type": "KONTEÓ", "req": "titkos", "hint": "Titkolózó viselkedés", "text": "titkos kódokat suttogva a mikrofonba"}
         ]
     }
-}
-
 defaults = {
 
 elif st.session_state.phase == "gossip_turn":
