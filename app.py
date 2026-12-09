@@ -229,7 +229,6 @@ elif st.session_state.phase == "results":
             {"slot": "HOL", "type": "KONTEÓ", "req": "zárt", "hint": "Zárt helyiség", "text": "a föld alatti aranybánya mélyén"},
             {"slot": "HOGYAN", "type": "BALJÓS MÓD", "req": "álca", "hint": "Eltakart / álcázott megjelenés", "text": "mint egy nemzetközi mesterkém"},
         {"slot": "HOGYAN", "type": "KONTEÓ", "req": "titkos", "hint": "Titkolózó viselkedés", "text": "titkos kódokat suttogva a mikrofonba"}
-        ]
     }
 }
 elif st.session_state.phase == "gossip_turn":
